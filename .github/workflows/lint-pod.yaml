@@ -11,7 +11,7 @@ jobs:
     name: Lint Podspec
     runs-on: macos-13
     steps: 
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v3.7.0
       - name: Lint podspec using local source
         working-directory: ./
         run: pod lib lint --verbose --allow-warnings
