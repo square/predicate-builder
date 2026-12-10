@@ -7,6 +7,8 @@ workflows:
         - 'actions/checkout@v3.7.0'
     '.github/workflows/run_tests.yaml':
         - 'actions/checkout@v3.7.0'
+    '.github/workflows/verify-actions-lock.yml':
+        - 'actions/checkout@v3.7.0'
         - 'github/gh-actions-lock@verify/v0.5.1'
 dependencies:
     'actions/checkout@v3.7.0':
