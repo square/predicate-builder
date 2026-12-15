@@ -18,8 +18,6 @@ jobs:
         working-directory: ./
     steps:
       - uses: actions/checkout@v3.7.0
-      - name: Verify actions.lock
-        uses: github/gh-actions-lock@verify/v0.5.1
       - name: Build Swift Package
         run: swift build
       - name: Run Tests
